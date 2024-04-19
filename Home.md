@@ -1,6 +1,5 @@
  # Descrição do projeto
- A plataforma tem como propósito facilitar dos dentistas e sua equipe. Ela consiste na união das informações dos pacientes, seus prontuários e as receitas
-a eles fornecidas. Além de gerenciar os agendamentos, pagamentos e do estoque daquela clínica.
+ A plataforma tem como propósito facilitar o trabalho dos dentistas e sua equipe. Ela consiste na união das informações dos pacientes, seus prontuários e as receitas a eles fornecidas. Além de gerenciar os agendamentos, pagamentos e do estoque daquela clínica.
  # Desenvolvedores
  Cauan Coutinho Forte
 
